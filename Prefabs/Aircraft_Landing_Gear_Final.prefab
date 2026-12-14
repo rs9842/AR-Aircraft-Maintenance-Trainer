@@ -1,0 +1,498 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5183497806999779747
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.08
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.08
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.08
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -108982521965740145, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      propertyPath: m_Name
+      value: Aircraft_Landing_Gear_Final
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7671547910384692576, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2723428641311904926}
+    - targetCorrespondingSourceObject: {fileID: 7671547910384692576, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 390248292031388564}
+    - targetCorrespondingSourceObject: {fileID: 5167208266028448905, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4653910297979633561}
+    - targetCorrespondingSourceObject: {fileID: 5167208266028448905, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3471405679901941113}
+    - targetCorrespondingSourceObject: {fileID: -7932344788584558838, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6221398902891697830}
+    - targetCorrespondingSourceObject: {fileID: -7932344788584558838, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 283325982412345320}
+    - targetCorrespondingSourceObject: {fileID: -8933655740012573827, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 913628114644945558}
+    - targetCorrespondingSourceObject: {fileID: -8933655740012573827, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1035979277451555529}
+    - targetCorrespondingSourceObject: {fileID: -1601494845774964725, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2180903776510684518}
+    - targetCorrespondingSourceObject: {fileID: -1601494845774964725, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 876050826408339767}
+    - targetCorrespondingSourceObject: {fileID: 7960968306690107577, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7650187773264983702}
+    - targetCorrespondingSourceObject: {fileID: 7960968306690107577, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4892699715314045688}
+    - targetCorrespondingSourceObject: {fileID: 2603641591819952268, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7856225980393630268}
+    - targetCorrespondingSourceObject: {fileID: 2603641591819952268, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2722646842918884735}
+    - targetCorrespondingSourceObject: {fileID: -4288168643009513054, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 716330207042041705}
+    - targetCorrespondingSourceObject: {fileID: -4288168643009513054, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1184491562619915560}
+    - targetCorrespondingSourceObject: {fileID: -8945731886019496526, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8546979759568085867}
+    - targetCorrespondingSourceObject: {fileID: -8945731886019496526, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1045987046493815855}
+  m_SourcePrefab: {fileID: 100100000, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!1 &25587012940236074 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5167208266028448905, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &4653910297979633561
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25587012940236074}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3391097823964935292, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &3471405679901941113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25587012940236074}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Cables
+  description: Lines/wiring routed along the gear. Inspect for damage or wear.
+--- !u!1 &257310580309622785 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4288168643009513054, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &716330207042041705
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257310580309622785}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3712287098227328090, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &1184491562619915560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257310580309622785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Wheel
+  description: The wheel carries the full weight of the aircraft, with the tire mounted on it, during taxi, takeoff, and landing. During inspection, check the wheels for abnormal play, and look for wear, deterioration, and corrosion.
+--- !u!1 &2996144671028465946 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7960968306690107577, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &7650187773264983702
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2996144671028465946}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6573300630695287274, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &4892699715314045688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2996144671028465946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Strut Piston
+  description: Part of the shock strut assembly. A landing gear inspection covers the whole gear structure, including attachments, struts, wheels, and brakes. Gear struts are checked for abnormal play.
+--- !u!1 &3285846411834447043 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7671547910384692576, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2723428641311904926
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3285846411834447043}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3533357021208743803, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &390248292031388564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3285846411834447043}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Tire
+  description: The tire can be checked visually. Look for abnormal wear, cuts, flat spots, and bulges. A bulge means separation, and the tire should be removed from service. Follow the aircraft maintenance manual limits.
+--- !u!1 &3326228450062770600 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1601494845774964725, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2180903776510684518
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3326228450062770600}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4642555195026057761, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &876050826408339767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3326228450062770600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Tire
+  description: The tire can be checked visually. Look for abnormal wear, cuts, flat spots, and bulges. A bulge means separation, and the tire should be removed from service. Follow the aircraft maintenance manual limits.
+--- !u!1 &4893790624841937630 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8933655740012573827, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &913628114644945558
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4893790624841937630}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4784482251620759557, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &1035979277451555529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4893790624841937630}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Light
+  description: Lighting on the gear. Check for damage.
+--- !u!1 &4914865310878714897 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8945731886019496526, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &8546979759568085867
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4914865310878714897}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6276989459123844885, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &1045987046493815855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4914865310878714897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Support
+  description: Structural support that connects the wheel assembly to the gear. Inspect attachments and structure for wear, corrosion, and misalignment.
+--- !u!1 &6198604261539182249 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7932344788584558838, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6221398902891697830
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6198604261539182249}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4550604564646444030, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &283325982412345320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6198604261539182249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Axle
+  description: The shaft the wheel rotates on. Check for abnormal wheel play.
+--- !u!1 &7191832926749759791 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2603641591819952268, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+  m_PrefabInstance: {fileID: 5183497806999779747}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &7856225980393630268
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7191832926749759791}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1426820992270183744, guid: 19e70f0062441894f94f5932bc1fe0be, type: 3}
+--- !u!114 &2722646842918884735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7191832926749759791}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1bddcc84dbc80e49ae45a01f47fb1e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SelectablePart
+  partName: Tire
+  description: The tire can be checked visually. Look for abnormal wear, cuts, flat spots, and bulges. A bulge means separation, and the tire should be removed from service. Follow the aircraft maintenance manual limits.
